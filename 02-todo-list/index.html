@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>待办事项</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>待办<em>清单</em></h1>
+            <p class="subtitle">记录你的每一件要事</p>
+        </div>
+
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="添加新任务..." maxlength="100">
+            <button id="addButton" class="btn-add">添加</button>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">全部</button>
+            <button class="filter-btn" data-filter="active">未完成</button>
+            <button class="filter-btn" data-filter="completed">已完成</button>
+        </div>
+
+        <div class="stats">
+            <span class="stats-item">共 <strong id="totalCount">0</strong> 项</span>
+            <span class="stats-item">待办 <strong id="activeCount">0</strong> 项</span>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <div class="empty-state" id="emptyState">
+            <p>暂无任务</p>
+            <span>添加一个任务开始吧</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
